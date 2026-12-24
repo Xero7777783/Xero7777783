@@ -3,7 +3,8 @@
 > Status: `ONLINE // BUILDING`
 
 ### `01 // STACK`
-* **Languages:** `Python` • `C` • `C++` • `C#` • `SQL`
+* * **Languages:** `Python` • `Bash` • `C` • `C++` • `C#` • `SQL`
+  * 
 * **Focus:** Full-Stack Systems, AI Automation & Application Security
 * **Security Practice:** Web Vulnerability Research & Exploitation 
 
