@@ -1,16 +1,22 @@
-## Hi there 👋
+```text
+// XERO — SYSTEM OVERVIEW
+> Architect of systems | Full-Stack & Security
+> Status: ONLINE // BUILDING
+```
 
-<!--
-**Xero7777783/Xero7777783** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `01 // STACK`
+* **Languages:** `Python` • `C` • `C++` • `C#` • `SQL`
+* **Focus:** Full-Stack Systems, AI Automation & Application Security
+* **Security Practice:** Web Vulnerability Research & Exploitation (`PortSwigger Labs`)
 
-Here are some ideas to get you started:
+### `02 // ACTIVE SYSTEMS`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| System | Function |
+| :--- | :--- |
+| **`noir-ai`** | Minimalist dark-mode AI workspace |
+| **`x-chess`** | Pitch-black chess engine & tactical AI |
+| **`Xero Terminal`** | Command-line interface & utility environment |
+
+```text
+[EOF] — Zero noise. Just working systems.
+```
