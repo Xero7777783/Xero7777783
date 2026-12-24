@@ -1,13 +1,11 @@
-```text
-// XERO — SYSTEM OVERVIEW
-> Architect of systems | Full-Stack & Security
-> Status: ONLINE // BUILDING
-```
+> `// XERO — SYSTEM OVERVIEW`  
+> Architect of systems | Full-Stack & Security  
+> Status: `ONLINE // BUILDING`
 
 ### `01 // STACK`
 * **Languages:** `Python` • `C` • `C++` • `C#` • `SQL`
 * **Focus:** Full-Stack Systems, AI Automation & Application Security
-* **Security Practice:** Web Vulnerability Research & Exploitation (`PortSwigger Labs`)
+* **Security Practice:** Web Vulnerability Research & Exploitation 
 
 ### `02 // ACTIVE SYSTEMS`
 
@@ -17,6 +15,5 @@
 | **`x-chess`** | Pitch-black chess engine & tactical AI |
 | **`Xero Terminal`** | Command-line interface & utility environment |
 
-```text
-[EOF] — Zero noise. Just working systems.
-```
+> `[EOF]` — Zero noise. Just working systems.
+> 
